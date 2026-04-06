@@ -1,0 +1,58 @@
+
+nav, div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem; 
+    padding: 0;
+    margin: 0;
+    padding-right: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #58a10e;
+}
+
+#logo {
+    height: 80px; 
+}
+
+body {
+    background-color: #f6f4d2;
+}
+
+#logo {
+    background-color: #f6f4d2;
+}
+
+h1 {
+    padding-top: 50px;
+}
+
+h2 {
+    padding-top: 30px;
+}
+
+h1, h2 {
+    color: rgb(225, 92, 92);
+}
+
+h3 {
+    color: #58a10e;
+}
+
+p {
+    padding-top: 10px;
+    color:#3f7708;
+}

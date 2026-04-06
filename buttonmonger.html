@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/**Gonna try and use this to throw onto my webpage so it can make the images link to the different codes I make**/
+.container { /**I believe this is defining the size of the button**/
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.container img { /****/
+  width: 100%;
+  height: auto;
+}
+
+.container .btn { /**I think this is the details and position of the button**/
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #cbdfbd;
+  color: #f6f4d2;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.container .btn:hover { /**Added some of my own colors. I think I'll copy this onto my webpage later.**/
+  background-color: #b6e098;
+}
+</style>
+</head>
+<body>
+
+<h2>Try It Out! - button</h2>
+<p>Add a button to an image:</p>
+
+<div class="container">
+      <img src="wwr/images/mountains.jpg" alt="Mountains" style="width:100%">
+  <button class="btn">Try It Out!</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        /* Insert styles here */
+        body{ 
+            margin: 0 auto;
+            font-family: Arial, sans-serif;
+            background: #FFFFFF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            width: 70%;
+            height: 75%;
+            max-width: 40%;
+            max-height: 100%;
+            padding: 100px;
+            background-color: #E8ECED;
+            border: solid 15px #06154b;
+            border-radius: 15px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+            background-image: url("images/christus.webp");
+        }
+        .image-gridone {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .image-gridtwo {
+            display: grid;
+            grid-column: repeat(4, 1fr); /* 4 columns */
+            gap: 1.25rem;
+        }
+        #p1{
+            grid-column: 1/1;
+        }
+        #p2{
+            grid-column: 2/2;
+        }
+        #p3 {
+            grid-column: 3/3;
+        }
+        #p4 {
+            grid-column: 4/4;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 100%;
+            border: solid 5px #fffe56;
+        }
+    </style>
+</head>
+<body>
+    <!-- Insert HTML elements here -->
+     <div class="card">
+        <h1 class="subtitle">
+            First Presidency
+        </h1>
+        <div class="image-gridone">
+            <img src="images/eyring.webp" alt="President Eyring">
+            <img src="images/oaks.webp" alt="President Oaks"> 
+            <img src="images/christofferson.webp" alt="President Christofferson">
+        </div>
+        <h2 class="qourum">
+            Quorum of the Twelve Apostles
+        </h2>
+         <div class="image-gridtwo">
+            <img id="p1" src="images/holland.webp" alt="Elder Holland">
+            <img id="p2" src="images/uchtdorf.webp" alt="Elder Uchtdorf">
+            <img id="p3" src="images/bednar.webp" alt="Elder Bednar">
+            <img id="p4" src="images/cook.webp" alt="Elder Cook">
+            <img id="p5" src="images/anderson.webp" alt="Elder Anderson">
+            <img id="p6" src="images/rasband.webp" alt="Elder Rasband">
+            <img id="p7" src="images/stevenson.webp" alt="Elder Stevenson">
+            <img id="p8" src="images/renlund.webp" alt="Elder Renlund">
+            <img id="p9" src="images/gong.webp" alt="Elder Gong">
+            <img id="p10" src="images/soares.webp" alt="Elder Soares">
+            <img id="p11" src="images/kearon.webp" alt="Elder Kearon">
+            <img id="p12" src="images/causse.webp" alt="Elder Causse">
+         </div>
+    </div>
+    </div>
+</body>
+</html>
+
+<!-- 
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dallin H. Oaks</title>
+    <style>
+        body {
+            margin: 0 auto;
+            font-family: Helvetica, Arial, sans-serif;
+            background: #FFECD7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            width: 35%;
+            max-width: 400px;
+            padding: 30px;
+            background-color: #008DB1;
+            border: 10px #06154b;
+            border-radius: 15px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+        .title {
+            color: #FFFFFE;
+            font: Helvetica;
+            margin: 0;
+        }
+        h1 {
+            justify-content: center;
+            color: white;
+        }
+        #Oakpic {
+            border: 7px solid white;
+        }
+        .subtitle {
+            color: #91E4FB;
+            font: Helvetica;
+            margin: 0;
+            /**link**/
+        }
+        a {
+            text-decoration: none;
+            color: #91F4EB;
+        }
+        .list {
+            color: #FFFFFE;
+            font-family: Helvetica;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .list li{
+            margin: 10px;
+        }
+        .quote {
+            color: #FFD783;
+            font-size: 1rem;
+            font-family: "Brush Script MT", "Nahum Brush Script";
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+     <div class=card>
+        center that jon
+        <h1>
+            Dallin H. Oaks
+        </h1>
+        <div class = subtitle>
+            <a href="https://www.churchofjesuschrist.org/?lang=eng">18th President of the Church of Jesus Christ of Latter-Day Saints</a>
+        </div>
+        <div class= pic>
+            <img id="Oakpic" src="images/oaks.webp" alt="President Oaks">
+        </div>
+        <ul class = list>
+            <li>Born: Aug 12, 1932</li>
+            <li>Apostle: Apr 7, 1984</li>
+            <li>Prophet: oct 14, 2025</li>
+        </ul>
+        <div class=quote>
+            "The only permanent solution to the differences that divide us is for all of us to follow our Savior's teachings and to gradually become even as He is."
+        </div>
+     </div>
+</body>
+</html> 
+
+border radius 30%
+img {
+border radius 50%
+}
+maske top flexbox (display flex flex direction align-items etc.)
+make top header
+
+
+
+---
+
+
+
+
+<div class="image-grid">
+    <img src="images/pic1.webp" alt="Pic 1">
+    <img src="images/pic2.webp" alt="Pic 2">
+    <img src="images/pic3.webp" alt="Pic 3">
+    <img src="images/pic4.webp" alt="Pic 4">
+    <img src="images/pic5.webp" alt="Pic 5">
+    <img src="images/pic6.webp" alt="Pic 6">
+    <img src="images/pic7.webp" alt="Pic 7">
+    <img src="images/pic8.webp" alt="Pic 8">
+    <img src="images/pic9.webp" alt="Pic 9">
+    <img src="images/pic10.webp" alt="Pic 10">
+    <img src="images/pic11.webp" alt="Pic 11">
+    <img src="images/pic12.webp" alt="Pic 12">
+</div>
+
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns */
+    grid-template-rows: repeat(3, auto);
+
+img {
+border-radius: 50%;
+}
+
+-->

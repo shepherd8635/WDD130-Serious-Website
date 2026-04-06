@@ -1,0 +1,86 @@
+/*
+Author: Seth Shepherd
+Class: WDD 130
+Date: 11 Feb 2026
+
+Citations 
+[0]
+[1] VS Code
+*/
+
+/* Add your CSS here to style your valentines day page */
+
+/*wrapper*/
+
+#wrapper{
+    color: white;
+    background-color: red;
+}
+
+/*header*/
+
+.header{
+    color: rgb(234, 42, 61);
+    text-align: center;
+    
+}
+
+/*nav*/
+
+nav {
+    background-color: pink
+}
+
+/*?*/
+
+/*main*/
+
+main {
+    background-color: darkred;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    color: pink;
+    text-align: center;
+    font-family: 'Times New Roman', Courier, monospace;
+}
+
+/*h1*/
+
+h1 {
+    grid-column: 1/4;
+}
+
+/*image*/
+
+img {
+    width: 60%;
+    grid-column: 1/4;
+    margin: 0 auto;
+    display: block;
+}
+
+/*sections*/
+
+section {
+    background-color: darkred;
+    margin-left: 70;
+    padding: 5%;
+    border: 1%;
+    font-size: medium;
+}
+
+/*footer*/
+
+body{
+    background-color: pink
+
+}
+
+/*footer {
+    
+}*/
+ul {
+    columns: 4;
+    column-gap: 40px;
+    color: red;
+}

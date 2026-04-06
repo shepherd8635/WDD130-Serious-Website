@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dallin H. Oaks Profile Card</title>
+
+  <!-- Google Font for the quote (Nanum Brush Script) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Brush+Script&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Helvetica, Arial, sans-serif;
+      background-color: #FFECD7; /* body color */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background-color: #008DB1; /* card color */
+      border: 4px solid #004E63; /* border color */
+      border-radius: 12px;
+      max-width: 420px;
+      padding: 24px 28px;
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .card-header {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .card-header img {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #004E63;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.6rem;
+      color: #FFFFFF; /* title color */
+    }
+
+    .card-subtitle {
+      margin: 4px 0 0;
+      font-size: 0.95rem;
+      color: #91E4FB; /* subtitle color */
+    }
+
+    .card-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0;
+      color: #FFFFFF; /* list color */
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .card-list li span.label {
+      font-weight: bold;
+    }
+
+    .card-quote {
+      margin-top: 12px;
+      font-family: "Nanum Brush Script", "Brush Script MT", cursive;
+      font-size: 1.4rem;
+      color: #FFD783; /* quote color */
+      line-height: 1.4;
+    }
+
+    .card-link {
+      margin-top: 16px;
+      font-size: 0.9rem;
+    }
+
+    .card-link a {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .card-link a:hover {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <!-- Replace src with actual image URL -->
+      <img src="dallin-oaks.jpg" alt="Dallin H. Oaks">
+      <div>
+        <h1 class="card-title">Dallin H. Oaks</h1>
+        <p class="card-subtitle">
+          18th President of the Church of Jesus Christ of Latter-day Saints
+        </p>
+      </div>
+    </div>
+
+    <ul class="card-list">
+      <li><span class="label">Born:</span> Aug 12, 1932</li>
+      <li><span class="label">Apostle:</span> Apr 7, 1984</li>
+      <li><span class="label">Prophet:</span> Oct 14, 2025</li>
+    </ul>
+
+    <p class="card-quote">
+      “The only permanent solution to the differences that divide us is for all of us to follow our Savior's teachings and to gradually become even as He is.”
+    </p>
+
+    <p class="card-link">
+      More information at
+      <a href="https://www.churchofjesuschrist.org" target="_blank" rel="noopener noreferrer">
+        churchofjesuschrist.org
+      </a>
+    </p>
+  </div>
+
+</body>
+</html>

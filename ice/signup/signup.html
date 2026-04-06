@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Feed Sign Up</title>
+
+    <style>
+        * {
+            margin: 0;
+        }
+
+        body {
+            background: rgb(120, 96, 64);
+        }
+        #formContainer {
+            background-color: rgb(232, 229, 196);
+            width: 400px;
+            height: auto;
+            padding-bottom: 20px;
+            border: 10px solid rgba(9, 9, 177, 0.666);
+            border-radius: 10%;
+            position: relative;
+        }
+        h3{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+            
+        }
+        #title {
+            background-image: url("./images/jesus_feeds_5000.jpeg");
+                background-position: center;
+                background-size: cover;
+            width: 100%;
+            height: 200px;
+            border-radius: 30px;
+            color: rgb(241, 233, 233);
+        }
+        #title h1{ 
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+        }
+        #title h2{ 
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+        
+        }
+        #main {
+            background-color: rgb(236, 235, 187);
+            border-radius: 10px;
+            margin: 0 auto;
+        }
+        #closeBtn {
+            position: absolute;
+            top: 10px;
+            right: 5px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+        }
+        body, input, label, button, title {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+
+    </style>
+
+
+
+
+</head>
+
+<body>
+    <div id="formContainer">
+        <div id ="title">
+            <h1> Daily Feed </h1>
+            <h2> Scripture a Day </h2>
+        </div>
+        <div id="main">
+
+        
+        <h3>Sign Up for Daily Scripture Feed</h3>
+        <form id="myForm">
+            <button type="button" id="closeBtn">X</button>
+            <label for="username">User Name:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Gender:</label>
+            <div>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+            </div>
+
+            <section>
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Subscribe to newsletter</label>
+            </section>
+
+            <section>
+                <input type="checkbox" id="conditions" name="conditions" required>
+                <label for="conditions">I acknowledge the terms and conditions</label>
+            </section>
+
+            <section>
+                <button type="submit">Submit</button>
+            </section>
+            <div id="tabs">
+                <img src="../signup/images/old_testament.webp" width="75px" id="oldtestament" alt="Old Testament" >
+                <img src="../signup/images/new_testament.webp" width="75px" id="newtestament" alt="New Testament" >
+                <img src="../signup/images/book_of_mormon.webp" width="75px" id="bom" alt="Book Of Mormon" >
+                <img src="../signup/images/doctrine_and_covenants.webp" width="75px" id="dnc" alt="DOctrine and Covenants" >
+                <img src="../signup/images/pearl_of_great_price.webp" width="75px" id="pogp" alt="Pearl of Great Price" >
+            </div>
+        </form>
+        </div>
+    </div>
+
+    <div id="output"></div>
+
+    <script>
+        // Here is some Javascript to start looking forward to wdd131
+        document.getElementById("closeBtn").addEventListener("click", function () {
+            document.getElementById("formContainer").style.display = "none";
+         });
+        const form = document.getElementById('myForm');
+        const output = document.getElementById('output');
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault(); // Stop form from actually submitting
+
+            const formData = new FormData(form);
+            const entries = [];
+
+            for (const [key, value] of formData.entries()) {
+                if (key == "password") {
+                    entries.push(`<strong>${key}</strong>: ${value} (you should probably encrypt the password)`);
+                } else {
+                    entries.push(`<strong>${key}</strong>: ${value}`);
+                }
+            }
+
+            output.innerHTML = `
+            <br>  
+            <h3>Here is the data that would be sent to the server:</h3>
+            <ul>
+                ${entries.map(item => `<li>${item}</li>`).join('')}
+            </ul>
+            `;
+                });
+    </script>
+
+</body>
+
+</html>
