@@ -43,3 +43,13 @@ p {
     color: #407709;
 }
 
+a {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 0;
+    color: rgb(225, 92, 92);
+}
+
+p, a {
+    text-align: center;
+}
